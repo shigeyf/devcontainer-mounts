@@ -13,6 +13,11 @@
     },
     {
       "type": "bind",
+      "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.claude",
+      "target": "/mnt/mounts/.claude"
+    },
+    {
+      "type": "bind",
       "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.azure",
       "target": "/mnt/mounts/.azure"
     }
